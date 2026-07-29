@@ -1,5 +1,7 @@
 # Deep Research Agent
 
+[![README 中文](https://img.shields.io/badge/README-中文-red)](README_CN.md)
+
 A multi-stage autonomous deep research system. Given a research question, it automatically executes the full pipeline: **Plan → Search → Browse → Extract → Report**.
 
 ## Architecture

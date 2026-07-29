@@ -1,5 +1,7 @@
 # Deep Research Agent
 
+[![README EN](https://img.shields.io/badge/README-English-blue)](README.md)
+
 多阶段自主深度研究系统。给定一个研究问题，自动完成 **规划 → 搜索 → 浏览 → 提取 → 报告** 全流程。
 
 ## 架构
